@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-invincib1e/Svg/refs/heads/master/waves/header-waves.svg" width="100%" alt="Decorative wave header" />
-</p>
-
 <h1 align="center">Hi, I'm I-invincib1e 👋</h1>
 
 <p align="center">
